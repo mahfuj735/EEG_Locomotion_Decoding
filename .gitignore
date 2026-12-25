@@ -1,0 +1,90 @@
+# ==============================================================================
+# .gitignore for EEG_Locomotion_Decoding
+# Protects unpublished manuscripts, submission packages, raw EEG data, & cache
+# ==============================================================================
+
+# OS & Cloud Storage Artifacts
+desktop.ini
+*/desktop.ini
+**/*/desktop.ini
+Thumbs.db
+.DS_Store
+
+# LaTeX Compilation Artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.spl
+*.bbl
+*.blg
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+texput.*
+
+# Python & Jupyter Notebook Artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+*.egg-info/
+.pytest_cache/
+
+# Large Raw EEG Recordings & Datasets (Download from OpenNeuro ds007526)
+*.edf
+*.bdf
+*.set
+*.fdt
+*.fif
+*.vhdr
+*.vmrk
+*.eeg
+*.mat
+
+# Unpublished Manuscripts & Private Submission Packages (Keep Local Only!)
+# Prevents unauthorized copying/plagiarism prior to peer-reviewed publication.
+paper.tex
+paper_elsarticle.tex
+paper.pdf
+references.bib
+build_submission_package.py
+JNEUMETH-D-26-01119.pdf
+paper submit/
+bspc_submit/
+preprint_research_square/
+archive/
+
+# Internal Drafts, Private Notes & Review Comments
+*.docx
+*.doc
+*.xlsx
+*.pptx
+Conversation_History.md
+Comprehensive_Research_Report.*
+RESEARCH_PLAN.md
+mermaid.md
+
+# Copyrighted Third-Party Literature
+Papers/
+
+# Intermediate Root & Legacy Methodology Drafts (Canonical vector figure: figures/fig_methodology_publication.*)
+/Final methodology.png
+/Final_methodology.png
+/methodology-egg.png
+/methodology_figure_eeg_locomotion.png
+/methodology_flowchart_publication_v2.png
+/methodology_premium_vertical.jpg
+figures/Final_methodology.png
+figures/fig_methodology_flowchart.jpg
+figures/fig_methodology_flowchart.png
+figures/fig_methodology_flowchart_premium.jpg
+figures/fig_methodology_flowchart_v2.png
+figures/fig_methodology_flowchart_vertical_premium.jpg
+
+# Temporary / Scratch Files
+output/**/__results___files/
+test_*
+.texposit/*
+!.texposit/ai-events.jsonl
+!.texposit/instructions.md

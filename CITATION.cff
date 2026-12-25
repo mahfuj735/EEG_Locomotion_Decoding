@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: >-
+  If you use this codebase, methodology, or analysis notebooks in your research,
+  please cite our study as below.
+title: >-
+  Artifact-Aware Cross-Subject EEG Locomotion Decoding: A Comparative Evaluation
+  of Classical and Deep Learning Models with Clinical Neurodynamics
+type: software
+authors:
+  - given-names: Md. Mahfujul Karim
+    family-names: Sheikh
+    email: mahfujul_cse735@nubtkhulna.ac.bd
+    affiliation: >-
+      Department of Computer Science and Engineering, Northern University of
+      Business and Technology Khulna, Khulna, Bangladesh
+    orcid: 'https://orcid.org/0009-0009-7413-091X'
+  - given-names: Md. Shahriar
+    family-names: Sajid
+    email: sajidshahriar72543@proton.me
+    affiliation: >-
+      Department of Computer Science and Engineering, Rajshahi University of
+      Engineering & Technology (RUET), Rajshahi-6204, Bangladesh
+    orcid: 'https://orcid.org/0009-0002-4050-6527'
+repository-code: 'https://github.com/mahfuj735/EEG_Locomotion_Decoding'
+url: 'https://github.com/mahfuj735/EEG_Locomotion_Decoding'
+abstract: >-
+  Official reproducible codebase for artifact-aware cross-subject EEG locomotion
+  decoding benchmarked on OpenNeuro ds007526 (N = 144; 116 Parkinson's disease
+  patients, 28 healthy controls; 34,904 balanced epochs) under leakage-free
+  5-Fold GroupKFold cross-validation, covering phase-invariant 5-band PSD tree
+  ensembles, Common Spatial Patterns (CSP), corrected EEGNet, Attention-CNN,
+  controlled EOG artifact sensitivity, frequency-band and wearable-channel
+  ablations, few-shot transfer learning, and edge latency profiling.
+keywords:
+  - Electroencephalography (EEG)
+  - Brain-Computer Interface (BCI)
+  - Locomotion Decoding
+  - Artifact Sensitivity
+  - Common Spatial Patterns (CSP)
+  - Parkinson's Disease
+  - Few-Shot Transfer Learning
+license: MIT
+year: 2026

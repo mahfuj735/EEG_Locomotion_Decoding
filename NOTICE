@@ -1,0 +1,43 @@
+INTELLECTUAL PROPERTY, AUTHORSHIP & ACADEMIC INTEGRITY NOTICE
+=============================================================
+
+Project: Artifact-Aware Cross-Subject EEG Locomotion Decoding: A Comparative
+         Evaluation of Classical and Deep Learning Models with Clinical Neurodynamics
+
+Authors:
+  1. Md. Mahfujul Karim Sheikh (Corresponding Author)
+     Department of Computer Science and Engineering,
+     Northern University of Business and Technology Khulna, Khulna, Bangladesh
+     ORCID: https://orcid.org/0009-0009-7413-091X
+     Email: mahfujul_cse735@nubtkhulna.ac.bd
+
+  2. Md. Shahriar Sajid
+     Department of Computer Science and Engineering,
+     Rajshahi University of Engineering & Technology (RUET), Rajshahi-6204, Bangladesh
+     ORCID: https://orcid.org/0009-0002-4050-6527
+     Email: sajidshahriar72543@proton.me
+
+Copyright (c) 2026 Md. Mahfujul Karim Sheikh and Md. Shahriar Sajid.
+
+1. SCOPE OF LICENSE
+   - Source code and analysis scripts in this repository are released under the
+     MIT License (see LICENSE) strictly for transparent scientific reproducibility,
+     requiring retention of copyright notices and proper scholarly citation.
+   - Manuscript text, publication figures (figures/), compiled result tables, and
+     unpublished scientific prose remain ALL RIGHTS RESERVED by the authors and
+     may NOT be copied, reproduced, or resubmitted as original work without prior
+     written permission and formal academic citation.
+
+2. PREPRINT & PUBLICATION PRIORITY
+   - A preprint version of this study is deposited with Research Square (2026),
+     and the manuscript is under formal peer-reviewed journal consideration.
+   - Any reuse of the methodology, benchmark results, figures, or code in academic
+     publications, theses, or derivative repositories MUST cite this work (see
+     CITATION.cff and README.md).
+
+3. THIRD-PARTY DATASET ATTRIBUTION
+   - This repository does NOT redistribute raw EEG recordings. All experiments
+     analyse the publicly available OpenNeuro dataset ds007526 (Version 1.0.1,
+     CC0 public domain license; doi:10.18112/openneuro.ds007526.v1.0.1), contributed
+     by Zoya Katzir, Daniel Vered, and Inbal Maidan (Neurology Institute, Tel Aviv
+     Sourasky Medical Center).
